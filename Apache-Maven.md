@@ -31,3 +31,7 @@ Generate report
 ```
 $mvnw jacoco:report
 ```
+
+
+### References
+* https://medium.com/@panachai.ny/spring-boot-init-and-improve-jacoco-code-coverage-on-spring-boot-bddd883c76eb
